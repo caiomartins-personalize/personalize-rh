@@ -1,0 +1,7 @@
+/config.php
+/.homologacao/
+/assets/uploads/
+/storage/uploads/
+/seed_local_demo.sql
+/release-*/
+/*.zip
